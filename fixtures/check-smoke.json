@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "candidate_id": "TDG-02D-CHECK-001",
+  "synthetic": true,
+  "purpose": "Authenticated GitHub Checks API smoke test",
+  "central_issue": 45,
+  "merge_authorization": false
+}
