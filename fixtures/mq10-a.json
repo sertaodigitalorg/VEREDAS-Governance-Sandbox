@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "scenario": "MQ-10",
+  "candidate_id": "MQ10-A",
+  "synthetic": true,
+  "purpose": "Independent cumulative merge queue fixture",
+  "central_issue": 45,
+  "merge_authorization": false
+}
